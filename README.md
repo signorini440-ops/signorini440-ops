@@ -1,6 +1,6 @@
-## Olá, eu sou o Samuel
+## Samuel Signorini
 
-Me formei em Engenharia Ambiental na Unesp de Presidente Prudente em 2026. Estou começando em geoprocessamento e sensoriamento remoto.
+Formado em Engenharia Ambiental pela Unesp de Presidente Prudente (2026), em início de carreira em geoprocessamento e sensoriamento remoto.
 
 ### Projeto principal: [geoanalyzer](https://github.com/signorini440-ops/geoanalyzer)
 
