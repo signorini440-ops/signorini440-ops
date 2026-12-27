@@ -4,7 +4,7 @@ Me formei em Engenharia Ambiental na Unesp de Presidente Prudente em 2026. Estou
 
 ### Projeto principal: [geoanalyzer](https://github.com/signorini440-ops/geoanalyzer)
 
-Mapa de uso do solo de Rio Claro (SP) com imagens Sentinel-2. O modelo acertou 71% de 786 pontos que não viu no treino. O [relatório](https://github.com/signorini440-ops/geoanalyzer/blob/main/estudo_satelite/README.md) mostra também onde ele erra.
+Mapa de uso do solo de Rio Claro (SP) com imagens Sentinel-2. Acurácia global de 71% em 786 pontos de validação. O método e a matriz de confusão estão no [relatório](https://github.com/signorini440-ops/geoanalyzer/blob/main/estudo_satelite/README.md).
 
 ### O que uso
 
