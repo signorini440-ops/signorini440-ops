@@ -1,20 +1,30 @@
 ## Samuel Signorini
 
-Formado em Engenharia Ambiental pela Unesp de Presidente Prudente (2026), em início de carreira em geoprocessamento e sensoriamento remoto.
+Formado em Engenharia Ambiental pela Unesp de Presidente Prudente (2026). Procuro vaga júnior ou trainee em
+geoprocessamento ou meio ambiente, no estado de São Paulo ou remota.
 
-### Projeto principal: [geoanalyzer](https://github.com/signorini440-ops/geoanalyzer)
+### Projeto
 
-Mapa de uso do solo de Rio Claro (SP) com imagens Sentinel-2. Acurácia global de 71% em 786 pontos de validação. O método e a matriz de confusão estão no [relatório](https://github.com/signorini440-ops/geoanalyzer/blob/main/estudo_satelite/README.md).
+**[Uso do solo em Rio Claro (SP)](https://github.com/signorini440-ops/geoanalyzer)**: mapa feito com imagens
+Sentinel-2 e áreas calculadas em Python. Acurácia global de 71% em 786 pontos de validação. O método e a
+matriz de confusão estão no [relatório](https://github.com/signorini440-ops/geoanalyzer/blob/main/estudo_satelite/README.md).
 
-### O que uso
+O código foi escrito com o Claude Code. Eu defini o objetivo e as etapas e aprovei cada uma.
+
+### Ferramentas
 
 - QGIS: intermediário
 - ArcGIS e AutoCAD: básico
-- Python: aprendendo, com apoio de IA (Claude Code)
+- Excel: análise de dados
+- Python: aprendendo
 
-### Experiência
+### Formação e experiência
 
-Estágio em consultoria ambiental em 2026, com mapas e levantamento de campo.
+- Estágio em consultoria ambiental (2026), com mapas e levantamento de campo.
+- Gerente de projetos na GeoAmbiental Jr., empresa júnior da Unesp, com diagnósticos ambientais e relatórios técnicos.
+- TCC sobre reaproveitamento de lodo de estação de tratamento de água, com ensaios de laboratório.
+- Trabalho sobre chuva e queimadas no Pantanal com dados MODIS e CHIRPS (2024).
+- Inglês avançado.
 
 ### Contato
 
