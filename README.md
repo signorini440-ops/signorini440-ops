@@ -3,13 +3,17 @@
 Formado em Engenharia Ambiental pela Unesp de Presidente Prudente (2026). Procuro vaga júnior ou trainee em
 geoprocessamento ou meio ambiente, no estado de São Paulo ou remota.
 
-### Projeto
+### Projetos
+
+**[GeoAgro](https://github.com/signorini440-ops/geoagro)**: ficha de imóveis rurais do Oeste Paulista com dados
+públicos (CAR, PRODES, MapBiomas), consultas em SQL e um estudo do acerto dos mapas de mata, com 320 pontos que
+marquei na imagem de satélite.
 
 **[Uso do solo em Rio Claro (SP)](https://github.com/signorini440-ops/geoanalyzer)**: mapa feito com imagens
 Sentinel-2 e áreas calculadas em Python. Acurácia global de 71% em 786 pontos de validação. O método e a
 matriz de confusão estão no [relatório](https://github.com/signorini440-ops/geoanalyzer/blob/main/estudo_satelite/README.md).
 
-O código foi escrito com o Claude Code. Eu defini o objetivo e as etapas e aprovei cada uma.
+O código dos dois foi escrito com o Claude Code. Eu defini o objetivo e as etapas e aprovei cada uma.
 
 ### Ferramentas
 
